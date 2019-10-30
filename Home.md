@@ -1,3 +1,3 @@
-# KEST
+# VERK
 
-Hérna geymi ég skýrslunar fyrir KEST verkefnin :)
+Hérna geymi ég skýrslunar fyrir VERK verkefnin :)

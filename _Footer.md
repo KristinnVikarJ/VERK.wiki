@@ -1,1 +1,1 @@
-`Kristinn - VERK`
+Kristinn - VERK

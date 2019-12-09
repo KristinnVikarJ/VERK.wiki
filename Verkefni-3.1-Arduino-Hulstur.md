@@ -4,4 +4,5 @@
 Eftir að hulsturið var búið að prenta voru smá þráðir sem þurfti að taka í burt með hníf en annars endaði prentið bara mjög vel.
 ![image](https://raw.githubusercontent.com/KristinnVikarJ/VERK/master/chrome_OMnX1rKgDS.png)
 ![image](https://raw.githubusercontent.com/KristinnVikarJ/VERK/master/chrome_kjh0rXAMqa.png)
+[niðurhal af 3d design](https://raw.githubusercontent.com/KristinnVikarJ/VERK/master/Funky%20Robo%20(1).zip)
 https://www.tinkercad.com/things/4CONVy1IZcd

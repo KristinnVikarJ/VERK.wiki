@@ -1,7 +1,7 @@
 # 5.1
 
-1. þá helst ljósið á, því arduino inputtið er tengt beint við 5V.
-2. til að klára hringrásina.
+1. þá helst ljósið á, því arduino inputtið er tengt beint við 5V, sem þýðir að stateið getur aldrei verið 0V (Ground).
+2. Svo að inputtið getur verið 0V eða Ground þegar takkinn er ekki ýttur á.
 3. 
 ```c
 int buttonState = 0;
@@ -30,10 +30,10 @@ void loop()
 # 5.2
 
 1. ADC breytir analog input í 10 bita tölu, tala á milli 0 og 1023
-2. Það myndi ekki virka því digital getur bara verið já eða nei en analog er tala á milli 0 og 1023
+2. Það les töluna sem 228 (OFF) eða 1023 (ON)
 
 # 5.3
-1. Það er hversu mörg bit per second. Ef það er of hratt les það hraðar en upplýsingarnar koma inn svo það koma oddar, en ef það er of hægt festist.
+1. Það er hversu mörg bit per second. Ef það er ekki sent á sama hraða og það er lesið þá enda upplýsingarnar ónýtar.
 
 # 5.4
 1. það mappar töluna í 8 bita tölu á milli 0 og 255, inputtið er 10 bitar en outputtið 8 bitarog þarf þess vegna að vera breytt í 8 bita.
